@@ -1,7 +1,5 @@
 import { Quote } from 'lucide-react'
-import { Reveal } from '@/components/shared/reveal'
 import { SectionHeading } from '@/components/shared/section-heading'
-import { cn } from '@/lib/utils'
 
 const TESTIMONIALS = [
   {
@@ -38,45 +36,46 @@ function getInitials(name: string) {
     .join('')
 }
 
+function TestimonialList({ hidden = false }: { hidden?: boolean }) {
+  return (
+    <ul aria-hidden={hidden || undefined} className="flex shrink-0 gap-6 pr-6">
+      {TESTIMONIALS.map((testimonial) => (
+        <li key={testimonial.name} className="w-80 shrink-0 sm:w-96">
+          <figure className="flex h-full flex-col justify-between gap-6 rounded-2xl border border-beige bg-ivory p-7">
+            <div className="flex flex-col gap-4">
+              <Quote className="size-6 text-gold-strong" aria-hidden="true" />
+              <blockquote className="font-serif text-lg leading-snug text-pretty">
+                <p>{testimonial.quote}</p>
+              </blockquote>
+            </div>
+            <figcaption className="flex items-center gap-3 border-t border-beige pt-5">
+              <span
+                aria-hidden="true"
+                className="flex size-10 items-center justify-center rounded-full bg-charcoal text-xs font-medium tracking-wider text-ivory"
+              >
+                {getInitials(testimonial.name)}
+              </span>
+              <span className="text-sm font-medium">{testimonial.name}</span>
+            </figcaption>
+          </figure>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 export function TestimonialsSection() {
   return (
-    <section aria-labelledby="testimonials-heading" className="bg-ivory py-16 text-charcoal sm:py-20">
+    <section aria-labelledby="testimonials-heading" className="bg-white py-16 text-charcoal sm:py-20">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <SectionHeading id="testimonials-heading" eyebrow="Testimonials" title="What Our Clients Say" />
+      </div>
 
-        <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-6">
-          {TESTIMONIALS.map((testimonial, index) => (
-            <li
-              key={testimonial.name}
-              className={cn('h-full', index < 2 ? 'lg:col-span-3' : 'lg:col-span-2', index === 4 && 'sm:col-span-2 lg:col-span-2')}
-            >
-              <Reveal delay={(index % 3) * 100} className="h-full">
-                <figure className="flex h-full flex-col justify-between gap-8 rounded-2xl border border-line bg-white p-7 sm:p-8">
-                  <div className="flex flex-col gap-5">
-                    <Quote className="size-6 text-gold" aria-hidden="true" />
-                    <blockquote
-                      className={cn(
-                        'font-serif leading-snug text-pretty',
-                        index < 2 ? 'text-xl sm:text-2xl' : 'text-lg sm:text-xl',
-                      )}
-                    >
-                      <p>{testimonial.quote}</p>
-                    </blockquote>
-                  </div>
-                  <figcaption className="flex items-center gap-3 border-t border-line pt-5">
-                    <span
-                      aria-hidden="true"
-                      className="flex size-10 items-center justify-center rounded-full bg-charcoal text-xs font-medium tracking-wider text-ivory"
-                    >
-                      {getInitials(testimonial.name)}
-                    </span>
-                    <span className="text-sm font-medium">{testimonial.name}</span>
-                  </figcaption>
-                </figure>
-              </Reveal>
-            </li>
-          ))}
-        </ul>
+      <div className="group mt-12 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
+        <div className="animate-marquee flex w-max group-hover:[animation-play-state:paused] group-focus-within:[animation-play-state:paused]">
+          <TestimonialList />
+          <TestimonialList hidden />
+        </div>
       </div>
     </section>
   )

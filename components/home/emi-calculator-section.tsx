@@ -72,7 +72,7 @@ export function EmiCalculatorSection() {
   }
 
   return (
-    <section aria-labelledby="emi-heading" className="border-y border-line bg-ivory py-16 text-charcoal sm:py-20">
+    <section aria-labelledby="emi-heading" className="border-y border-line bg-white py-16 text-charcoal sm:py-20">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <SectionHeading
           id="emi-heading"
@@ -82,7 +82,7 @@ export function EmiCalculatorSection() {
         />
 
         <div className="mt-12 grid gap-6 lg:grid-cols-5">
-          <div className="flex flex-col gap-8 rounded-2xl border border-line bg-white p-6 sm:p-8 lg:col-span-3">
+          <div className="flex flex-col gap-8 rounded-2xl border border-beige bg-ivory p-6 sm:p-8 lg:col-span-3">
             <SliderField
               label="Loan Amount"
               prefix="₹"

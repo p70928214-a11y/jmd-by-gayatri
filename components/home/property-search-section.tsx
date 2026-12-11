@@ -57,9 +57,9 @@ export function PropertySearchSection() {
   }
 
   return (
-    <section aria-labelledby="property-search-heading" className="border-b border-line bg-ivory">
+    <section aria-labelledby="property-search-heading" className="border-b border-line bg-white">
       <div className="mx-auto max-w-7xl px-5 py-12 lg:px-8">
-        <div className="rounded-2xl border border-line bg-white p-6 shadow-[0_24px_48px_-36px_rgba(23,23,23,0.35)] sm:p-8">
+        <div className="rounded-2xl border border-beige bg-ivory p-6 shadow-[0_24px_48px_-36px_rgba(23,23,23,0.35)] sm:p-8">
           <h2 id="property-search-heading" className="font-serif text-2xl text-charcoal sm:text-3xl">
             Find Your Property
           </h2>

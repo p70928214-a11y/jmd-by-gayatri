@@ -7,6 +7,7 @@ import { HeroSection } from '@/components/home/hero-section'
 import { PropertyCategoriesSection } from '@/components/home/property-categories-section'
 import { PropertySearchSection } from '@/components/home/property-search-section'
 import { ServicesSection } from '@/components/home/services-section'
+import { TestimonialsSection } from '@/components/home/testimonials-section'
 import { WhyChooseSection } from '@/components/home/why-choose-section'
 import { SITE } from '@/lib/site'
 
@@ -48,6 +49,7 @@ export default function HomePage() {
       <PropertyCategoriesSection />
       <WhyChooseSection />
       <ServicesSection />
+      <TestimonialsSection />
       <EnquiryCtaSection />
       <ContactPreviewSection />
     </>

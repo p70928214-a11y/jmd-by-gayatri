@@ -22,16 +22,16 @@ export function Logo({ tone = 'dark', className }: LogoProps) {
       <span
         className={cn(
           'inline-flex rounded-md transition-colors',
-          isLight && 'bg-white p-1.5',
+          isLight && 'rounded-full bg-white p-0.5',
         )}
       >
         <Image
-          src="/images/jmd-logo-trimmed.png"
+          src="/images/jmd-logo.png"
           alt={`${SITE.name} home`}
-          width={981}
-          height={614}
+          width={396}
+          height={396}
           priority
-          className="h-12 w-auto"
+          className="size-14"
         />
       </span>
     </Link>

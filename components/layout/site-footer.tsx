@@ -9,6 +9,11 @@ export function SiteFooter() {
 
   return (
     <footer className="border-t border-line bg-white text-charcoal">
+      <div className="border-b border-line">
+        <div className="mx-auto flex max-w-7xl justify-center px-5 py-6 lg:px-8">
+          <SocialLinks />
+        </div>
+      </div>
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 sm:grid-cols-2 lg:grid-cols-12 lg:px-8 lg:py-20">
         <div className="lg:col-span-5">
           <Logo />
@@ -16,9 +21,6 @@ export function SiteFooter() {
           <p className="mt-6 text-xs uppercase tracking-[0.25em] text-charcoal/70">
             Zero Brokerage Fees, subject to applicable terms
           </p>
-          <div className="mt-6">
-            <SocialLinks />
-          </div>
         </div>
 
         <nav aria-label="Footer" className="lg:col-span-3">

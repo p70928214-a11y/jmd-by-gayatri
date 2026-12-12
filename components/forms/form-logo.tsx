@@ -5,11 +5,11 @@ import { cn } from '@/lib/utils'
 export function FormLogo({ className }: { className?: string }) {
   return (
     <Image
-      src="/images/jmd-logo-trimmed.png"
+      src="/images/jmd-logo.png"
       alt={SITE.name}
-      width={981}
-      height={614}
-      className={cn('h-14 w-auto', className)}
+      width={396}
+      height={396}
+      className={cn('size-20', className)}
     />
   )
 }

@@ -183,6 +183,19 @@
   animation: scroll-cue 2.4s ease-in-out infinite;
 }
 
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 45s linear infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -192,7 +205,41 @@
   }
   .animate-fade-up,
   .animate-popup-in,
-  .animate-scroll-cue {
+  .animate-scroll-cue,
+  .animate-marquee {
     animation: none;
   }
+}
+
+.emi-range {
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  background: linear-gradient(to right, var(--color-navy) var(--progress), var(--color-line) var(--progress));
+  cursor: pointer;
+}
+
+.emi-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--color-golden);
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 4px rgb(23 23 23 / 0.35);
+}
+
+.emi-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--color-golden);
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 4px rgb(23 23 23 / 0.35);
+}
+
+.emi-range:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 4px;
 }

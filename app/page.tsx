@@ -51,9 +51,9 @@ export default function HomePage() {
       <AboutPreviewSection />
       <PropertyCategoriesSection />
       <WhyChooseSection />
-      <ServicesSection />
       <EmiCalculatorSection />
       <TestimonialsSection />
+      <ServicesSection />
       <EnquiryCtaSection />
       <ContactPreviewSection />
     </>

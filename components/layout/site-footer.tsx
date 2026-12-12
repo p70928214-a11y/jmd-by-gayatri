@@ -8,7 +8,7 @@ export function SiteFooter() {
   const currentYear = new Date().getFullYear()
 
   return (
-    <footer className="border-t border-line bg-white text-charcoal">
+    <footer className="border-t border-line bg-brown text-charcoal">
       <div className="border-b border-line">
         <div className="mx-auto flex max-w-7xl justify-center px-5 py-6 lg:px-8">
           <SocialLinks />
